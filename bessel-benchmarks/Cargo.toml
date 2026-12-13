@@ -10,10 +10,11 @@ default = ["into"]
 into = []
 
 [dependencies]
+num = { version = "0.4.3" }
+
+[dev-dependencies]
 amos-bessel-rs = { path = "../amos-bessel-rs" }
 bessel-zeros = { path = "../bessel-zeros" }
-real-bessel = { path = "../real-bessel" }
-num = { version = "0.4.3" }
 criterion = { version = "0.8.2" }
 
 [[bench]]

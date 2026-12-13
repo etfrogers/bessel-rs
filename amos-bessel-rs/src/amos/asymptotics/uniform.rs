@@ -94,10 +94,7 @@ pub(crate) fn i_uniform_asymp1<T: BesselFloat>(
             // Now check whether the decremented effective order has dropped
             // below the assymptotic limit
             let effective_order = order + T::from_usize(*n_remaining - 1);
-            if effective_order < mc.asymptotic_order_limit {
-                return Ok(true);
-            }
-            Ok(false)
+            Ok(effective_order < mc.asymptotic_order_limit)
         };
 
     // As the high-order I values can underflow to zero easily (and break the backward recurrence)
