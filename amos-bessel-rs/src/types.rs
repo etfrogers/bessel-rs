@@ -82,6 +82,7 @@ pub trait BesselFloat:
     fn from_cpx64(value: Complex<f64>) -> Complex<Self>;
 
     /// Returns the raw bitwise representation of this float.
+    #[deprecated(since = "1.2.0", note = "unused; will be removed in 2.0.0")]
     fn to_bits(self) -> u64;
 
     /// Creates a vector of length `n` containing complex zeros.
