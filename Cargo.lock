@@ -73,7 +73,6 @@ dependencies = [
  "bessel-zeros",
  "criterion",
  "num",
- "real-bessel",
 ]
 
 [[package]]
